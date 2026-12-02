@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notification Manager</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_log">Held notifications</string>
+    <string name="title_new_rule">New rule</string>
+    <string name="title_edit_rule">Edit rule</string>
+
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_next">Next</string>
+    <string name="action_save">Save</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_delete_rule">Delete rule</string>
+    <string name="action_new_rule">New rule</string>
+
+    <!-- System surfaces -->
+    <string name="listener_label">Notification Manager muting</string>
+    <string name="tile_label">Mute apps</string>
+    <string name="tile_no_rules">Tap to set up</string>
+    <string name="widget_label">Mute apps</string>
+    <string name="widget_description">Shows and switches your quick rule</string>
+    <string name="widget_turn_on">Turn on</string>
+    <string name="widget_turn_off">Turn off</string>
+    <string name="channel_summaries">Block summaries</string>
+    <string name="channel_summaries_description">One quiet note when a block ends, saying what was held</string>
+    <plurals name="summary_title">
+        <item quantity="one">%1$s ended · %2$d notification held</item>
+        <item quantity="other">%1$s ended · %2$d notifications held</item>
+    </plurals>
+
+    <!-- Rule status -->
+    <string name="status_off">Off</string>
+    <string name="status_no_apps">On · no apps chosen</string>
+    <string name="status_muting_open">Muting until you switch it off</string>
+    <string name="status_muting_until">Muting until %1$s</string>
+    <string name="status_scheduled_next">Scheduled · next starts %1$s</string>
+    <string name="moment_tomorrow">tomorrow %1$s</string>
+    <string name="window_all_day">All day</string>
+    <string name="window_times_overnight">%1$s–%2$s next day</string>
+    <string name="status_finished">Finished · all its dates have passed</string>
+    <string name="days_every_day">Every day</string>
+    <string name="days_weekdays">Weekdays</string>
+    <string name="days_weekends">Weekends</string>
+    <string name="days_none">No days</string>
+
+    <!-- Home -->
+    <string name="hero_all_on">Notifications are on</string>
+    <plurals name="hero_muting_apps">
+        <item quantity="one">Muting %d app</item>
+        <item quantity="other">Muting %d apps</item>
+    </plurals>
+    <string name="hero_until">%1$s · until %2$s</string>
+    <string name="hero_until_off">%1$s · until you switch it off</string>
+    <string name="hero_next">Next: %1$s at %2$s</string>
+    <string name="hero_hint_switch">Switch a rule on to mute its apps</string>
+    <string name="hero_hint_start">Pick the apps to keep quiet, and when</string>
+    <plurals name="hero_held">
+        <item quantity="one">%d held</item>
+        <item quantity="other">%d held</item>
+    </plurals>
+    <string name="section_rules">Rules</string>
+    <string name="access_card_title">Allow notification access</string>
+    <string name="access_card_body">To hide notifications from the apps you mute, Android needs to let Notification Manager see them. It reads them on this device only and never sends anything anywhere.</string>
+    <string name="access_card_body_restricted">To hide notifications from the apps you mute, Android needs to let Notification Manager see them. It reads them on this device only. If the switch is greyed out because the app was installed from outside Play, open App info, tap ⋮ and choose \"Allow restricted settings\" first.</string>
+    <string name="access_card_action">Open settings</string>
+    <string name="notify_card_title">Get a summary when a block ends</string>
+    <string name="notify_card_body">One quiet notification tells you how many were held and from which apps. Nothing else is ever posted.</string>
+    <string name="notify_card_action">Allow</string>
+    <string name="starter_title">Start with your work apps</string>
+    <string name="starter_body">On leave or off for the evening? Create a rule with Teams, Outlook and the other work apps on this device, then switch it on for as long as you need.</string>
+    <string name="starter_work">Create \"Work apps\"</string>
+    <string name="starter_custom">Choose apps myself</string>
+
+    <!-- Mute duration -->
+    <string name="duration_title">Mute %1$s for…</string>
+    <string name="duration_open">Until I switch it off</string>
+    <string name="duration_hour">1 hour</string>
+    <string name="duration_4_hours">4 hours</string>
+    <string name="duration_tomorrow">Until tomorrow morning</string>
+    <string name="duration_date">Until a date…</string>
+    <string name="duration_date_hint">Such as the day you\'re back</string>
+    <string name="duration_pick_title">Mute until</string>
+
+    <!-- Rule editor -->
+    <string name="rule_default_name">Muted apps</string>
+    <string name="rule_default_work_name">Work apps</string>
+    <string name="editor_name">Name</string>
+    <string name="editor_section_apps">Apps</string>
+    <string name="editor_choose_apps">Choose apps</string>
+    <string name="editor_choose_apps_hint">Pick at least one app to mute</string>
+    <string name="editor_change_apps">Add or remove apps</string>
+    <string name="editor_section_when">When</string>
+    <string name="editor_mode_demand">When switched on</string>
+    <string name="editor_mode_schedule">On a schedule</string>
+    <string name="editor_mode_demand_hint">Mutes whenever the rule is on: for an hour, until a date, or until you switch it off.</string>
+    <string name="editor_mode_schedule_hint">While the rule is on, mutes only during these times: every week on chosen days, or on specific dates. Times past midnight carry into the next day.</string>
+    <string name="editor_add_window">Add times</string>
+    <string name="editor_enabled">Rule is on</string>
+    <string name="editor_enabled_demand">Mutes these apps as soon as you save</string>
+    <string name="editor_enabled_schedule">Follows the schedule as soon as you save</string>
+    <string name="editor_ends">Switch off automatically</string>
+    <string name="editor_ends_never">Never</string>
+    <string name="editor_ends_at">At %1$s</string>
+    <string name="editor_ends_body">The rule switches itself off at the time you set — handy for the day you\'re back.</string>
+    <string name="editor_ends_change">Change</string>
+    <string name="editor_ends_clear">Never switch off</string>
+    <string name="window_add_title">Add times</string>
+    <string name="window_edit_title">Edit times</string>
+    <string name="window_from">From</string>
+    <string name="window_until">Until</string>
+    <string name="window_pick_days">Pick at least one day</string>
+    <string name="window_repeat_weekly">Every week</string>
+    <string name="window_repeat_dates">On dates</string>
+    <string name="window_change_dates">Change</string>
+    <plurals name="window_day_count">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <string name="window_calendar_title">Pick a day, or a first and last day</string>
+    <string name="window_same_time">24 hours</string>
+    <string name="window_next_day_short">next day</string>
+    <string name="window_summary">Mutes: %1$s</string>
+    <string name="window_note_range_all_day">One continuous block, from the start of the first day to the end of the last.</string>
+    <string name="window_note_range_hours">The same hours on each day in the range.</string>
+    <string name="dates_today">Today</string>
+    <string name="dates_tomorrow">Tomorrow</string>
+    <string name="dates_weekend">This weekend</string>
+    <string name="dates_next_7">Next 7 days</string>
+    <string name="editor_window_past">Past · %1$s</string>
+    <string name="editor_all_past">All these dates have passed, so this rule switches itself off. Add new times to use it again.</string>
+    <string name="window_past_title">Past times</string>
+    <string name="window_past_body">These dates have passed, so this entry can\'t be changed. Remove it, or add new times.</string>
+    <string name="delete_title">Delete \"%1$s\"?</string>
+    <string name="delete_body">Its apps won\'t be muted by it any more. Held notifications stay in the log.</string>
+
+    <!-- App picker -->
+    <string name="picker_title">Apps to mute</string>
+    <string name="picker_done">Done (%1$d)</string>
+    <string name="picker_search">Search apps</string>
+    <string name="picker_section_work">Work apps on this device</string>
+    <string name="picker_section_all">All apps</string>
+    <string name="picker_work_profile">Work profile</string>
+
+    <!-- Log -->
+    <string name="log_empty_title">Nothing held</string>
+    <string name="log_empty_body">Notifications hidden while a rule is muting appear here, so nothing is lost.</string>
+    <plurals name="log_summary">
+        <item quantity="one">%d notification held. Tap one to open its app.</item>
+        <item quantity="other">%d notifications held. Tap one to open its app.</item>
+    </plurals>
+    <string name="log_filter_all">All</string>
+    <string name="log_today">Today</string>
+    <string name="log_yesterday">Yesterday</string>
+    <string name="log_text_not_saved">Text not saved (see Settings)</string>
+    <string name="log_clear">Clear log</string>
+    <string name="log_clear_title">Clear the log?</string>
+    <string name="log_clear_body">Every held notification is removed from this list. The apps themselves keep their own messages.</string>
+
+    <!-- Settings: muting -->
+    <string name="section_muting">Muting</string>
+    <string name="setting_quick_rule">Quick toggle</string>
+    <string name="setting_quick_rule_none">Create a rule first</string>
+    <string name="setting_summary">Summary when a block ends</string>
+    <string name="setting_summary_subtitle">One quiet note with how many were held</string>
+    <string name="setting_save_text">Save notification text</string>
+    <string name="setting_save_text_subtitle">Keep titles and messages in the log, on this device only</string>
+    <string name="setting_retention">Keep held notifications for</string>
+    <string name="retention_day">1 day</string>
+    <string name="retention_week">1 week</string>
+    <string name="retention_month">30 days</string>
+    <string name="retention_three_months">90 days</string>
+
+    <!-- Settings: access -->
+    <string name="section_access">Access</string>
+    <string name="setting_access_listener">Notification access</string>
+    <string name="setting_access_notify">Notifications</string>
+    <string name="setting_access_alarms">Alarms &amp; reminders</string>
+    <string name="setting_restricted">Greyed-out switch?</string>
+    <string name="setting_restricted_subtitle">App info → ⋮ → Allow restricted settings</string>
+    <string name="access_granted">Granted</string>
+    <string name="access_required">Not granted — needed to mute</string>
+    <string name="access_optional_summary">Not granted — optional, for the summary</string>
+    <string name="access_optional_alarms">Not granted — optional, for on-the-minute summaries</string>
+
+    <!-- About -->
+    <string name="section_about">About</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="privacy_statement_body">Notification Manager works entirely on your device. It reads notifications only to hide the ones you asked it to and to keep its log, which stays on this device and is never backed up. There\'s no account, no analytics and no internet access.</string>
+    <string name="setting_faq">Questions &amp; answers</string>
+    <string name="setting_faq_subtitle">How muting works, and its limits</string>
+    <string name="section_privacy_policy">Privacy Policy</string>
+    <string name="section_open_source_licenses">Open-source licenses</string>
+    <string name="settings_row_licenses_subtitle">Third-party software notices</string>
+
+    <!-- Q&A -->
+    <string name="faq_q_how">How does it mute an app?</string>
+    <string name="faq_a_how">With Notification access, Android shows every new notification to this app. When one comes from an app a rule is muting, it\'s removed from your phone straight away and saved to the log. Nothing is changed in the other app or its settings, so switching the rule off puts everything back to normal.</string>
+    <string name="faq_q_sound">Why did I still hear a sound?</string>
+    <string name="faq_a_sound">Android starts a notification\'s sound or vibration at the same moment it tells listeners about it, so a held notification can still make a short sound before it disappears. To silence an app completely while you\'re away, also turn its sound off in Android\'s settings for that app, or use Do Not Disturb.</string>
+    <string name="faq_q_calls">Do calls still ring?</string>
+    <string name="faq_a_calls">Yes. Incoming calls, calls in progress, music, navigation and other ongoing notifications are never hidden — Android doesn\'t allow it, and hiding them would only hide that something is running.</string>
+    <string name="faq_q_work">Does it work with a work profile?</string>
+    <string name="faq_a_work">Usually. Apps in your work profile are listed with a \"Work profile\" tag, and their notifications reach this app like any other. Some organisations block that through their device policy; if work notifications still appear, that\'s the reason, and Android\'s own \"Pause work apps\" is the alternative.</string>
+    <string name="faq_q_restricted">The Notification access switch is greyed out</string>
+    <string name="faq_a_restricted">Android 13 and newer restrict this permission for apps installed from outside Play. Open App info for Notification Manager, tap ⋮ in the corner and choose \"Allow restricted settings\", then try again.</string>
+    <string name="faq_q_lost">Do I lose the messages?</string>
+    <string name="faq_a_lost">No. Only the notification is hidden; the message is still waiting in the app. The log here lists what was held, and tapping an entry opens its app.</string>
+    <string name="faq_q_timing">Why was the summary a few minutes late?</string>
+    <string name="faq_a_timing">Muting is always exact: every notification is checked against the clock the moment it arrives. The summary and the tile and widget refresh run on an alarm, which Android may delay a little to save battery unless you allow \"Alarms &amp; reminders\" in Settings → Access.</string>
+    <string name="faq_q_dnd">How is this different from Do Not Disturb?</string>
+    <string name="faq_a_dnd">Do Not Disturb silences everything except what you allow. This does the opposite: everything stays as it is except the apps you choose, on their own schedule, and what they sent is kept in one list for when you\'re back.</string>
+
+
+    <!-- Settings: appearance -->
+    <string name="section_appearance">Appearance</string>
+    <string name="setting_dynamic_color">Dynamic Color (Material You)</string>
+    <string name="setting_dynamic_color_subtitle">Sync with wallpaper colors</string>
+    <string name="setting_color_theme">Color Theme</string>
+    <string name="setting_theme">Theme</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="theme_mode_system">System Default</string>
+    <string name="color_theme_default">App Default</string>
+    <string name="color_theme_ocean">Ocean</string>
+    <string name="color_theme_forest">Forest</string>
+    <string name="color_theme_sunset">Sunset</string>
+    <string name="color_theme_grape">Grape</string>
+    <string name="color_theme_rose">Rose</string>
+    <string name="color_theme_slate">Slate</string>
+    <string name="color_theme_gold">Gold</string>
+    <string name="color_theme_teal">Teal</string>
+    <string name="color_theme_plum">Plum</string>
+    <string name="color_theme_moss">Moss</string>
+    <string name="color_theme_coral">Coral</string>
+    <string name="color_theme_indigo">Indigo</string>
+    <string name="color_theme_mustard">Mustard</string>
+    <string name="color_theme_crimson">Crimson</string>
+    <string name="color_theme_mint">Mint</string>
+    <string name="color_theme_periwinkle">Periwinkle</string>
+    <string name="setting_theme_contrast">Contrast</string>
+    <string name="contrast_standard">Standard</string>
+    <string name="contrast_medium">Medium</string>
+    <string name="contrast_high">High</string>
+    <string name="setting_pure_dark">Pure Black</string>
+    <string name="setting_pure_dark_subtitle">True black background in dark theme</string>
+    <string name="setting_absolute_dark">Absolute Black</string>
+    <string name="setting_absolute_dark_subtitle">Flatten every surface to black in dark theme</string>
+
+    <string name="section_licenses_intro_title">Compliance &amp; Credits</string>
+    <string name="section_licenses_intro_body">Notification Manager is built using world-class open-source software. Below is a list of the libraries that make this app possible.</string>
+    <string name="license_badge_apache">Apache 2.0</string>
+    <string name="license_badge_android_sdk">Android SDK License</string>
+    <string name="library_version_license_format">%1$s • %2$s</string>
+    <string name="licenses_footer_format">%1$s © %2$d. All trademarks are the property of their respective owners.</string>
+    <string name="lib_desc_compose">UI toolkit for native Android</string>
+    <string name="lib_desc_core_ktx">Kotlin extensions for Android core APIs</string>
+</resources>

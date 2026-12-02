@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash screen background only; all other UI theming is driven by Compose MaterialTheme. -->
+    <color name="splash_background">#FDF8FD</color>
+
+    <!-- Widget (RemoteViews can't use the Compose theme). Android 12+ uses wallpaper colors: values-v31. -->
+    <color name="widget_surface">#F3EDF7</color>
+    <color name="widget_text">#1D1B20</color>
+    <color name="widget_text_secondary">#49454F</color>
+    <color name="widget_toggle_on">#2A7FFF</color>
+    <color name="widget_on_toggle_on">#FFFFFF</color>
+    <color name="widget_toggle_off">#E0E0E8</color>
+    <color name="widget_on_toggle_off">#49454F</color>
+</resources>
